@@ -1,0 +1,17 @@
+.card {
+  min-height: 146px;
+  border: 1px solid #e3e8f2;
+  border-radius: 15px;
+  background: #fff;
+  padding: 20px 10px 15px;
+  box-shadow: 0 9px 25px rgb(35 54 103 / 4%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.avatar { width: 48px; height: 48px; object-fit: contain; margin-bottom: 12px; }
+.name { color: #2b3750; font-size: 14px; font-weight: 750; margin: 0 0 8px; }
+.status { display: flex; gap: 5px; align-items: center; font-size: 12px; font-weight: 650; margin: 0; }
+.online { color: #15995b; }
+.offline { color: #e14f5f; }
+.dot { display: inline-block; background: currentColor; width: 7px; height: 7px; border-radius: 50%; }
