@@ -1,6 +1,6 @@
-# React Homework — Module 1: Components & Styling
+Тема 2. Компоненти та стилізація. Домашня робота
 
-GoIT Neoversity • Topic 2: Components and styling
+Topic 2: Components and styling
 
 A single-page React application that displays a social profile, a friends list,
 and a transaction history. The project demonstrates reusable functional
@@ -11,7 +11,6 @@ component-scoped CSS Modules. All three assignments appear on the same page.
 
 - [GitHub repository](https://github.com/fedorstoiets/goit-neo-react-hw-module1)
 - [Live application on Vercel](https://goit-neo-react-hw-module1-seven-gamma.vercel.app/)
-- [Download the latest repository ZIP](https://github.com/fedorstoiets/goit-neo-react-hw-module1/archive/refs/heads/main.zip)
 
 ## Implemented assignments
 
