@@ -4,7 +4,13 @@ export default function Profile({ name, tag, location, image, stats }) {
   return (
     <div className={styles.profile}>
       <div className={styles.description}>
-        <img className={styles.avatar} src={image} alt="User avatar" width="104" height="104" />
+        <img
+          className={styles.avatar}
+          src={image}
+          alt="User avatar"
+          width="104"
+          height="104"
+        />
         <p className={styles.name}>{name}</p>
         <p className={styles.tag}>@{tag}</p>
         <p className={styles.location}>{location}</p>

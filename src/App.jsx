@@ -18,7 +18,10 @@ export default function App() {
       </header>
 
       <div className={styles.layout}>
-        <section className={styles.profileSection} aria-labelledby="profile-title">
+        <section
+          className={styles.profileSection}
+          aria-labelledby="profile-title"
+        >
           <div className={styles.sectionHeader}>
             <span className={styles.sectionNumber}>01</span>
             <h2 id="profile-title">Social profile</h2>
@@ -32,7 +35,10 @@ export default function App() {
           />
         </section>
 
-        <section className={styles.friendsSection} aria-labelledby="friends-title">
+        <section
+          className={styles.friendsSection}
+          aria-labelledby="friends-title"
+        >
           <div className={styles.sectionHeader}>
             <span className={styles.sectionNumber}>02</span>
             <h2 id="friends-title">Friends</h2>
@@ -41,16 +47,23 @@ export default function App() {
           <FriendList friends={friends} />
         </section>
 
-        <section className={styles.transactionsSection} aria-labelledby="transactions-title">
+        <section
+          className={styles.transactionsSection}
+          aria-labelledby="transactions-title"
+        >
           <div className={styles.sectionHeader}>
             <span className={styles.sectionNumber}>03</span>
             <h2 id="transactions-title">Transaction history</h2>
-            <span className={styles.count}>{transactions.length} transactions</span>
+            <span className={styles.count}>
+              {transactions.length} transactions
+            </span>
           </div>
           <TransactionHistory items={transactions} />
         </section>
       </div>
-      <footer className={styles.footer}>Built with React · Vite · CSS Modules</footer>
+      <footer className={styles.footer}>
+        Built with React · Vite · CSS Modules
+      </footer>
     </main>
   );
 }

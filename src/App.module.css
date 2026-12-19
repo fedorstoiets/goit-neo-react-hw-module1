@@ -3,7 +3,9 @@
   margin: 0 auto;
   padding: 56px 0 28px;
 }
-.header { margin-bottom: 45px; }
+.header {
+  margin-bottom: 45px;
+}
 .eyebrow {
   display: inline-block;
   color: #3669e9;
@@ -19,16 +21,26 @@
   margin: 0 0 12px;
   color: #17223b;
 }
-.subtitle { color: #76829a; font-size: 16px; margin: 0; }
+.subtitle {
+  color: #76829a;
+  font-size: 16px;
+  margin: 0;
+}
 .layout {
   display: grid;
   grid-template-columns: 365px minmax(0, 1fr);
   gap: 38px 34px;
   align-items: start;
 }
-.profileSection { grid-column: 1; }
-.friendsSection { grid-column: 2; }
-.transactionsSection { grid-column: 1 / -1; }
+.profileSection {
+  grid-column: 1;
+}
+.friendsSection {
+  grid-column: 2;
+}
+.transactionsSection {
+  grid-column: 1 / -1;
+}
 .sectionHeader {
   display: flex;
   align-items: center;
@@ -50,11 +62,32 @@
   border-radius: 7px;
   padding: 6px 8px;
 }
-.count { color: #8b95aa; font-size: 12px; margin-left: auto; }
-.footer { text-align: center; color: #9ba4b5; font-size: 12px; padding-top: 42px; }
+.count {
+  color: #8b95aa;
+  font-size: 12px;
+  margin-left: auto;
+}
+.footer {
+  text-align: center;
+  color: #9ba4b5;
+  font-size: 12px;
+  padding-top: 42px;
+}
 @media (max-width: 780px) {
-  .page { width: min(550px, calc(100% - 32px)); padding-top: 32px; }
-  .header { margin-bottom: 32px; }
-  .layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .profileSection, .friendsSection, .transactionsSection { grid-column: 1; }
+  .page {
+    width: min(550px, calc(100% - 32px));
+    padding-top: 32px;
+  }
+  .header {
+    margin-bottom: 32px;
+  }
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .profileSection,
+  .friendsSection,
+  .transactionsSection {
+    grid-column: 1;
+  }
 }
